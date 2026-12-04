@@ -39,7 +39,6 @@ Giáng Sinh năm nay, tớ chỉ mong cậu luôn bình an và giữ được s�
 
 Giáng Sinh an lành nhé.
 
-(Bạn có thể thay toàn bộ đoạn văn này bằng lời chúc riêng của chính bạn trong hằng số FINAL_LETTER_CONFIG ở file js/config.js!)`,
   signature: "Thân mến, Người Gửi Thư ❄"
 };
 
