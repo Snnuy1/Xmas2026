@@ -35,7 +35,7 @@ const ITEM_CATALOG = {
   },
   clue_star: {
     sprite: "star",
-    name: "Manh mối: Ngôi sao",
+    name: "Manh mối: Vật trang trí",
     getDetail: () => `<div style="display:flex; align-items:center; gap:8px; font-family:var(--font-pixel); font-size:17px; font-weight:700; color:var(--red-main); margin-bottom:6px;">${pixelIcon("star", 20)}<span>Mảnh giấy trên cây thông</span></div><p>Biểu tượng: <strong>Ngôi sao</strong> — Ký tự ghi trên giấy: <strong style="font-family:var(--font-pixel); font-size:22px; color:var(--pine-main);">N</strong></p>`
   },
   clue_snowflake: {
